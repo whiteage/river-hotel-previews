@@ -1,0 +1,6 @@
+:HL["/river-hotel-previews/club-november-v8/_next/static/css/37d7a5098b84a830.css","style"]
+:HL["/river-hotel-previews/club-november-v8/_next/static/css/fc3a5f0718edcd96.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"korporativy-v-dekabre","s":["booking","map"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"zh","h":112,"c":"$Q2"}]]
+0:{"b":"kWq2ZFj14GHEUsFJ-5TKp","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

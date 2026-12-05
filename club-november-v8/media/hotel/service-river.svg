@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 560" preserveAspectRatio="none">
+  <view id="vertical" viewBox="1300 0 560 1200" preserveAspectRatio="none"/>
+  <defs>
+    <linearGradient id="water" x1="0" x2="1" y1="0" y2=".7" gradientUnits="objectBoundingBox">
+      <stop stop-color="#90cfc6"/><stop offset=".37" stop-color="#68b7b2"/><stop offset=".72" stop-color="#91d0c8"/><stop offset="1" stop-color="#5aadaf"/>
+    </linearGradient>
+    <path id="channel" d="M-45 40C140 -8 294 0 443 34s211 44 346 14 219-18 322 7 110 17 141 8v468c-131 26-200 23-303-3s-186-29-322 4-222 25-341-10S68 481-45 523Z"/>
+    <path id="rushes" d="M-11 0q1-12-5-20M-9 1q-1-18 4-28M-4 0q-2-9 7-16M3 0q2-9 0-19M6 1q4-9 8-11m-30 14q12-3 28 0" fill="none" stroke="#719784" stroke-width="1.6" stroke-linecap="round"/>
+    <g id="ripples" fill="none" stroke="#e1f4e9" stroke-linecap="round" stroke-width="1.6">
+      <path d="M0 0q17 3 35-1m7-1 13-2M12 6q14 1 26-1"/>
+    </g>
+    <clipPath id="frame"><path d="M0 0h1200v560H0z"/></clipPath>
+    <g id="drawing" clip-path="url(#frame)">
+      <path fill="#f2f1e7" d="M0 0h1200v560H0z"/>
+      <use xlink:href="#channel" fill="url(#water)" stroke="#d7e3cf" stroke-width="32"/>
+      <use xlink:href="#channel" fill="url(#water)" stroke="#e9eee0" stroke-width="9"/>
+      <use xlink:href="#channel" fill="url(#water)" stroke="#8eb6a6" stroke-width="1.4"/>
+      <g fill="none" stroke="#91ac96" opacity=".55" stroke-linecap="round">
+        <path d="M-15 15C176-27 287-18 453 18S668 41 759 26m22-4q61-17 137-17m54 2q54 0 110 21"/>
+        <path d="M-14 539c112-49 215-16 308 10s196 36 300 9m21-6q56-14 99-21m227 17q138 41 271 6"/>
+      </g>
+      <g fill="none" stroke="#d3ece1" stroke-width="1.7" opacity=".85" stroke-linecap="round">
+        <path d="M-35 87C113 50 214 47 328 84m44 14q37 14 76 37m493 29q88-10 150 34"/>
+        <path d="M-17 330c94-34 149-1 222 41m38 24c115 59 203 88 300 48m252-49q76-15 151 23m17 8q98 47 188 29"/>
+        <path d="M447 158q58 37 96 50m12 4 32 8m257-40q23-7 61-12"/>
+        <path d="M349 419q43 16 81 18m10 1q26 0 51-6m544-18q39 9 73 9"/>
+      </g>
+      <g opacity=".8">
+        <use xlink:href="#rushes" transform="translate(573 57)"/>
+        <use xlink:href="#rushes" transform="translate(591 58) scale(.67)"/>
+        <use xlink:href="#rushes" transform="translate(205 513) scale(.8)"/>
+        <use xlink:href="#rushes" transform="translate(188 509) scale(.55)"/>
+        <use xlink:href="#rushes" transform="translate(1048 551)"/>
+        <use xlink:href="#rushes" transform="translate(1066 552) scale(.65)"/>
+      </g>
+      <use xlink:href="#ripples" transform="translate(44 109)"/>
+      <use xlink:href="#ripples" transform="translate(396 368) rotate(9)"/>
+      <use xlink:href="#ripples" transform="translate(636 327) rotate(-17)"/>
+      <use xlink:href="#ripples" transform="translate(919 194) scale(.8)"/>
+      <use xlink:href="#ripples" transform="translate(1031 407) rotate(9)"/>
+    </g>
+  </defs>
+  <use xlink:href="#drawing"/>
+  <use xlink:href="#drawing" transform="translate(1860 0) rotate(90)"/>
+</svg>

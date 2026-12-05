@@ -1,0 +1,6 @@
+:HL["/river-hotel-previews/territory-map-v5/_next/static/css/37d7a5098b84a830.css","style"]
+:HL["/river-hotel-previews/territory-map-v5/_next/static/css/069c5d693170d206.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"hotel/junior-suite-3","s":["booking","map"]},"h":96,"c":"$Q3"}]]
+1:[["children",{"s":"de","h":112,"c":"$Q2"}]]
+0:{"b":"YG19VwR6rbP0vhAxLZXlQ","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

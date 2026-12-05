@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 312 144" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wood" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#b97843"/><stop offset=".46" stop-color="#dfad72"/><stop offset="1" stop-color="#aa693e"/>
+    </linearGradient>
+    <linearGradient id="inside" x2=".15" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#e4c79d"/><stop offset=".18" stop-color="#f8edd6"/><stop offset=".7" stop-color="#fff5df"/><stop offset="1" stop-color="#dfc5a1"/>
+    </linearGradient>
+    <path id="hull" d="M34 38C79 19 146 16 202 22c46 5 78 24 102 49-28 25-63 42-108 47-61 7-125 2-163-14-4-21-4-45 1-66Z"/>
+    <g id="oar">
+      <path d="m58 45 37-30 6-7 12-6q4 0 2 4l-9 10-9 3-37 29Z" fill="#ca8c50" stroke="#674a35" stroke-width="1.1" stroke-linejoin="round"/>
+      <path d="m99 15 11-9" fill="none" stroke="#efd0a0" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <!-- The wake widens behind the flat transom. -->
+  <g fill="none" stroke="#ecfffa" stroke-linecap="round">
+    <path d="M4 35q10 2 19 9M6 105q11-3 17-9m-8-43q4 1 7 3" stroke-width="2.2" opacity=".8"/>
+    <path d="m10 74 9-1m-16 9 10-2m6 32 9-6" stroke-width="1.4" opacity=".7"/>
+  </g>
+  <use href="#hull" transform="translate(1 5)" fill="#276e73" opacity=".28"/>
+  <use href="#hull" fill="#28585a" stroke="#234947" stroke-width="1.8"/>
+  <path d="M37 40C83 22 147 20 201 25c44 5 75 22 98 46-26 22-60 39-104 44-56 7-120 2-159-13-3-19-3-43 1-62Z" fill="url(#wood)" stroke="#ffefd0" stroke-width="1.8"/>
+  <path d="M48 43c39-16 100-18 152-13 37 4 67 18 88 41-24 20-52 35-93 39-54 6-112 2-148-11-3-19-3-38 1-56Z" fill="url(#inside)" stroke="#916941" stroke-width="1.5"/>
+  <!-- The two end decks leave a clear cockpit for the service name. -->
+  <g fill="url(#wood)" stroke="#946c45" stroke-width="1.3">
+    <path d="M48 43q8-3 16-5-5 33-1 67l-16-6q-4-27 1-56Z"/>
+    <path d="M246 43q27 10 42 28-17 16-44 27 9-26 2-55Z"/>
+  </g>
+  <g fill="none" stroke="#8f623b" stroke-width="1.05" stroke-linecap="round" opacity=".9">
+    <path d="M50 54l11-2m-12 15 11-1m-11 13 11 1m-10 12 11 1m191-43 22 13m-22-2 28 9m-28 7 22-3m-23 13 15-6"/>
+  </g>
+  <g fill="#eac88a" stroke="#795832" stroke-width="1">
+    <circle cx="68" cy="38" r="2.5"/><circle cx="68" cy="106" r="2.5"/>
+    <circle cx="280" cy="71" r="2.3"/>
+  </g>
+</svg>

@@ -1,0 +1,291 @@
+{
+  "locations": {
+    "beach": {
+      "title": "Beach pool",
+      "category": "By the pool",
+      "description": "Sun loungers line the open gallery beside the long pool. Across the water, beyond the hedge, square parasols shade three small terraces.",
+      "media": [
+        {
+          "title": "At the pool’s edge",
+          "caption": "The pale pool edge leads the eye past the water and sun loungers to the timber posts of the gallery.",
+          "alt": "The pale pool edge leads the eye past the water and sun loungers to the timber posts of the gallery."
+        },
+        {
+          "title": "The terrace from the apartments",
+          "caption": "The apartments look out over the pool, the gallery and the three terraces along the promenade.",
+          "alt": "The apartments look out over the pool, the gallery and the three terraces along the promenade."
+        },
+        {
+          "title": "Lettering on the pool floor",
+          "caption": "The RiverSide name shows through the water. Ladders with twin handrails line the long sides of the pool.",
+          "alt": "The RiverSide name shows through the water. Ladders with twin handrails line the long sides of the pool."
+        },
+        {
+          "title": "Evening by the gallery",
+          "caption": "The pool reflects the beach building’s windows and the lights beneath the canopy.",
+          "alt": "The pool reflects the beach building’s windows and the lights beneath the canopy."
+        }
+      ]
+    },
+    "room-bath": {
+      "title": "Private bathhouse",
+      "category": "Bathhouses",
+      "description": "The private bathhouse faces the beach pool. Its covered gallery follows the water’s edge, with brick pillars and timber braces.",
+      "media": [
+        {
+          "title": "Gallery by the water",
+          "caption": "An open gallery runs the length of the pool. A gable and two wide dormer windows rise above its dark eaves.",
+          "alt": "An open gallery runs the length of the pool. A gable and two wide dormer windows rise above its dark eaves."
+        },
+        {
+          "title": "Beneath the gallery eaves",
+          "caption": "Brick pillars and timber braces frame the open side of the gallery.",
+          "alt": "Brick pillars and timber braces frame the open side of the gallery."
+        },
+        {
+          "title": "The façade at dusk",
+          "caption": "In the evening light, the pillars alternate with illuminated openings along the water.",
+          "alt": "In the evening light, the pillars alternate with illuminated openings along the water."
+        }
+      ]
+    },
+    "hotel-pool": {
+      "title": "Hotel pool",
+      "category": "By the pool",
+      "description": "The pool sits in a courtyard between the hotel buildings. Sun loungers line the deck, and the water is just a few steps from the wooden veranda.",
+      "media": [
+        {
+          "title": "On the pool deck",
+          "caption": "From the pool edge, the view takes in the water, the sun loungers and the hotel façades around the courtyard.",
+          "alt": "From the pool edge, the view takes in the water, the sun loungers and the hotel façades around the courtyard."
+        },
+        {
+          "title": "From the balcony",
+          "caption": "The balcony overlooks the whole courtyard, with its rectangular pool, rows of sun loungers and veranda beside the building opposite.",
+          "alt": "The balcony overlooks the whole courtyard, with its rectangular pool, rows of sun loungers and veranda beside the building opposite."
+        },
+        {
+          "title": "Into the water",
+          "caption": "Curved metal handrails rise above the wooden pool edging.",
+          "alt": "Curved metal handrails rise above the wooden pool edging."
+        },
+        {
+          "title": "The courtyard at dusk",
+          "caption": "Evening light falls on the open pool terrace and the hotel windows.",
+          "alt": "Evening light falls on the open pool terrace and the hotel windows."
+        }
+      ]
+    },
+    "hotels": {
+      "title": "Hotel buildings",
+      "category": "Accommodation",
+      "description": "Two hotel buildings share a courtyard with a garden and a pool. Recessed balconies beneath a pitched roof overlook it on one side, and a covered veranda on the other.",
+      "media": [
+        {
+          "title": "An evening in the hotel garden",
+          "caption": "Light glows in the recessed balconies above the garden between the hotel buildings.",
+          "alt": "Light glows in the recessed balconies above the garden between the hotel buildings."
+        },
+        {
+          "title": "The hotel from the driveway",
+          "caption": "From the car park you can see the pitched roof, the pale gable end and the brickwork around the hotel entrance.",
+          "alt": "From the car park you can see the pitched roof, the pale gable end and the brickwork around the hotel entrance."
+        },
+        {
+          "title": "The courtyard veranda",
+          "caption": "A wooden veranda stretches beneath a long canopy along the pale hotel façade.",
+          "alt": "A wooden veranda stretches beneath a long canopy along the pale hotel façade."
+        },
+        {
+          "title": "Balconies and clinker brick",
+          "caption": "The long façade reveals the brick cladding, metal railings and the soffit beneath the roof.",
+          "alt": "The long façade reveals the brick cladding, metal railings and the soffit beneath the roof."
+        }
+      ]
+    },
+    "apartments": {
+      "title": "Apartments",
+      "category": "Accommodation",
+      "description": "The apartments stand right on the river, beside the beach pool. A glazed veranda faces the promenade, while a hedge runs along the pale façade on the pool side.",
+      "media": [
+        {
+          "title": "The apartments from the river",
+          "caption": "The glazed end of the veranda faces the water. Behind it, a pitched roof runs the length of the building.",
+          "alt": "The glazed end of the veranda faces the water. Behind it, a pitched roof runs the length of the building."
+        },
+        {
+          "title": "From the pool side",
+          "caption": "A green hedge separates the pool from the long façade. Vertical strips of glass block break up the pale wall.",
+          "alt": "A green hedge separates the pool from the long façade. Vertical strips of glass block break up the pale wall."
+        },
+        {
+          "title": "Glass blocks in the evening light",
+          "caption": "A vertical strip of glass block divides the rows of windows beneath the pitched roof.",
+          "alt": "A vertical strip of glass block divides the rows of windows beneath the pitched roof."
+        }
+      ]
+    },
+    "parking": {
+      "title": "Car park",
+      "category": "Around the resort",
+      "description": "The car park lies in front of the two hotel buildings, with both entrances in view.",
+      "media": [
+        {
+          "title": "The hotel forecourt",
+          "caption": "Parking spaces sit in front of the two hotel buildings. The courtyard entrance is visible between them.",
+          "alt": "Parking spaces sit in front of the two hotel buildings. The courtyard entrance is visible between them."
+        },
+        {
+          "title": "By the hotel entrance",
+          "caption": "Painted lines mark out the parking bays. Beyond them is the entrance to the building with the pitched roof.",
+          "alt": "Painted lines mark out the parking bays. Beyond them is the entrance to the building with the pitched roof."
+        },
+        {
+          "title": "The car park at dusk",
+          "caption": "The hotel windows light up beyond a row of parked cars.",
+          "alt": "The hotel windows light up beyond a row of parked cars."
+        }
+      ]
+    },
+    "bath": {
+      "title": "Suvorov Bathhouse",
+      "category": "Bathhouses",
+      "description": "The main entrance to Suvorov Bathhouse faces the garden. On the river side, a terrace with a white canopy runs along the tall windows.",
+      "media": [
+        {
+          "title": "Windows on the river",
+          "caption": "From the promenade, you can see the evening glow behind the tall windows of the riverside wing.",
+          "alt": "From the promenade, you can see the evening glow behind the tall windows of the riverside wing."
+        },
+        {
+          "title": "Suvorov Bathhouse and the garden",
+          "caption": "The main entrance faces the garden. A white canopy stands between the two wings of the bathhouse.",
+          "alt": "The main entrance faces the garden. A white canopy stands between the two wings of the bathhouse."
+        },
+        {
+          "title": "Entrance from the garden",
+          "caption": "The main entrance to Suvorov Bathhouse opens onto a paved garden path.",
+          "alt": "The main entrance to Suvorov Bathhouse opens onto a paved garden path."
+        },
+        {
+          "title": "The raised pool and plunge tub",
+          "caption": "A raised pool and a plunge tub stand on the open terrace beside the bathhouse.",
+          "alt": "A raised pool and a plunge tub stand on the open terrace beside the bathhouse."
+        }
+      ]
+    },
+    "tent": {
+      "title": "Bathhouse terrace",
+      "category": "Bathhouses",
+      "description": "On the terrace at Suvorov Bathhouse, a white canopy stands beside the outdoor pool. Sun loungers line the water, with the promenade just beyond.",
+      "media": [
+        {
+          "title": "Canopy and pool from the river",
+          "caption": "The white canopy faces the promenade. Beside it are the pool, a round plunge tub and a deck with sun loungers.",
+          "alt": "The white canopy faces the promenade. Beside it are the pool, a round plunge tub and a deck with sun loungers."
+        },
+        {
+          "title": "The raised pool and plunge tub",
+          "caption": "A raised pool and a plunge tub stand on the open terrace beside the bathhouse.",
+          "alt": "A raised pool and a plunge tub stand on the open terrace beside the bathhouse."
+        },
+        {
+          "title": "The bathhouse courtyard canopy",
+          "caption": "White fabric spans the inner corner of the L-shaped building.",
+          "alt": "White fabric spans the inner corner of the L-shaped building."
+        },
+        {
+          "title": "The canopy’s edge",
+          "caption": "The lower chord of the metal truss is visible beneath the pale fabric.",
+          "alt": "The lower chord of the metal truss is visible beneath the pale fabric."
+        },
+        {
+          "title": "The canopy at dusk",
+          "caption": "Evening lights pick out the white canopy in the bathhouse courtyard.",
+          "alt": "Evening lights pick out the white canopy in the bathhouse courtyard."
+        }
+      ]
+    },
+    "garden": {
+      "title": "Riverside garden",
+      "category": "Gardens and walks",
+      "description": "The garden paths meet in a circular clearing among the greenery. From here, broad steps lead straight down to the water.",
+      "media": [
+        {
+          "title": "The garden by Suvorov Bathhouse",
+          "caption": "From above, the island of greenery, its paths and the bathhouse entrance come into view.",
+          "alt": "From above, the island of greenery, its paths and the bathhouse entrance come into view."
+        },
+        {
+          "title": "Along the garden path",
+          "caption": "From the steps down to the river, a path leads through the garden to the bathhouse.",
+          "alt": "From the steps down to the river, a path leads through the garden to the bathhouse."
+        },
+        {
+          "title": "Steps to the promenade",
+          "caption": "Broad steps link the garden’s upper terrace to the riverside promenade.",
+          "alt": "Broad steps link the garden’s upper terrace to the riverside promenade."
+        },
+        {
+          "title": "The garden at dusk",
+          "caption": "From the riverbank, you can see the lamps along the paths and the illuminated bathhouse entrance.",
+          "alt": "From the riverbank, you can see the lamps along the paths and the illuminated bathhouse entrance."
+        }
+      ]
+    },
+    "quay": {
+      "title": "Riverside promenade",
+      "category": "By the river",
+      "description": "The promenade looks out over the river. It follows the beach terrace, passing the garden steps and the walkway down to the pier.",
+      "media": [
+        {
+          "title": "The promenade from the river",
+          "caption": "Beyond the ornamental railing are globe lamps, terraces with parasols and waterside pavilions.",
+          "alt": "Beyond the ornamental railing are globe lamps, terraces with parasols and waterside pavilions."
+        },
+        {
+          "title": "Riverside terraces",
+          "caption": "Three terraces with parasols open onto the promenade along the water.",
+          "alt": "Three terraces with parasols open onto the promenade along the water."
+        },
+        {
+          "title": "Pavilions by the water",
+          "caption": "The beach pavilions stand just behind the lamps lining the promenade.",
+          "alt": "The beach pavilions stand just behind the lamps lining the promenade."
+        },
+        {
+          "title": "Along the waterfront at dusk",
+          "caption": "Lamps trace the promenade in front of the illuminated pavilions.",
+          "alt": "Lamps trace the promenade in front of the illuminated pavilions."
+        }
+      ]
+    },
+    "pier": {
+      "title": "Pier",
+      "category": "By the river",
+      "description": "A short gangway leads from the promenade to the floating pier. From here you can see the RiverSide waterfront from the river itself.",
+      "media": [
+        {
+          "title": "The pier from the river",
+          "caption": "The modular pontoon runs parallel to the shore. A gangway from the promenade joins it at the centre.",
+          "alt": "The modular pontoon runs parallel to the shore. A gangway from the promenade joins it at the centre."
+        },
+        {
+          "title": "On the floating pontoon",
+          "caption": "At eye level, the view takes in the decking, the gangway and the terraces along the shore.",
+          "alt": "At eye level, the view takes in the decking, the gangway and the terraces along the shore."
+        },
+        {
+          "title": "Sections of the pontoon",
+          "caption": "The joints between deck sections and the mooring fittings are visible along the pontoon edge.",
+          "alt": "The joints between deck sections and the mooring fittings are visible along the pontoon edge."
+        },
+        {
+          "title": "Lights by the pier",
+          "caption": "At dusk, a narrow strip of water separates the pontoon from the promenade.",
+          "alt": "At dusk, a narrow strip of water separates the pontoon from the promenade."
+        }
+      ]
+    }
+  }
+}

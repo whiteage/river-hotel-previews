@@ -1,0 +1,53 @@
+1:"$Sreact.fragment"
+2:I[6774,[],""]
+3:I[7100,[],""]
+8:"static/chunks/2187-13d77c4b9f393e6c.js"
+9:"static/chunks/8215-0904f260a9a23dfd.js"
+a:"static/chunks/2409-0b04fc7a56ab89dc.js"
+b:"static/chunks/app/zh/layout-458187cc0b016308.js"
+c:I[4153,["2187","$8","8215","$9","2409","$a","4878","$b"],"SiteShell"]
+d:"static/chunks/37-5431759cde53f0f2.js"
+e:"static/chunks/app/zh/page-3e8207149ca8d9d9.js"
+f:I[2187,["2187","$8","8215","$9","37","$d","8445","$e"],""]
+25:"ViewportBoundary"
+26:I[2751,[],"$25"]
+27:"MetadataBoundary"
+28:I[2751,[],"$27"]
+29:"$Sreact.suspense"
+2a:I[9758,[],"IconMark"]
+:HL["/river-hotel-previews/territory-map-v5/_next/static/css/37d7a5098b84a830.css","style"]
+5:X
+5:C
+6:X
+13:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"BreadcrumbList\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"首页\",\"item\":\"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/zh/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"宾客指南\",\"item\":\"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/zh/help/\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"付款方式\",\"item\":\"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/zh/help/sposoby-oplaty/\"}]}"}}],["$","section",null,{"className":"container content_section__aZDAL","children":[["$","div",null,{"className":"content_intro__UOjTV","children":[["$","h1",null,{"children":"付款方式"}],["$","p",null,{"children":"面向 RiverSide 宾客的服务和订单付款说明。"}]]}],["$","div",null,{"className":"content_prose__LT9Kr","children":[["$","h2","0",{"children":"沙滩躺椅预订付款"}],"$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21"]}],false]}]],["$L22"],"$L23"]}],"p":"$@24","v":null,"s":"$6"}}]]
+11:[["children",{"s":{"n":"slug","t":"c","k":"help/sposoby-oplaty","s":["booking","map"]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"p":"$@12","v":"$5","s":"$6"},"c":"$Q13"}]]
+7:[["children",{"s":"zh","h":112,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/river-hotel-previews/territory-map-v5/_next/static/css/37d7a5098b84a830.css","precedence":"next"}]],["$","html",null,{"lang":"zh","className":"__variable_aaecc4 __variable_fe4679","children":["$","body",null,{"children":[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"Hotel\",\"@id\":\"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/#hotel\",\"name\":\"RiverSide\",\"url\":\"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/\",\"image\":\"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/riverside/wp-content/uploads/2023/06/dji_0053-scaled.jpg\",\"telephone\":\"+7 (4012) 66-30-20\",\"email\":\"riversidehotel@mail.ru\",\"identifier\":\"С392026022945\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Ялтинская улица, 20А/1\",\"addressLocality\":\"Калининград\",\"addressCountry\":\"RU\"},\"hasMap\":\"https://yandex.ru/maps/org/1265250897/\"}"}}],["$","$Lc",null,{"rooms":[{"slug":"standart","title":"Стандарт"},{"slug":"uluchshennyy","title":"Улучшенный"},{"slug":"komfort","title":"Комфорт"},{"slug":"junior-suite","title":"Полулюкс"},{"slug":"junior-suite-2","title":"Полулюкс 2"},{"slug":"junior-suite-3","title":"Полулюкс 3"},{"slug":"suite-river","title":"Люкс с видом на реку"},{"slug":"family-suite","title":"Семейный люкс"}],"year":2026,"locale":"zh","analytics":null,"children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[["$","section",null,{"className":"container error-page","children":[["$","h1",null,{"children":"页面未找到"}],["$","p",null,{"children":"浏览酒店客房，或返回 RiverSide 首页。"}],["$","div",null,{"children":[["$","$Lf",null,{"className":"button","href":"/zh/hotel/","children":"酒店客房"}],["$","$Lf",null,{"className":"button button--outline","href":"/zh/","children":"返回首页"}]]}]]}],[]]}]}]]}]}]]}],"p":"$@10","v":null,"s":"$6"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}],"p":"$@4","v":"$5","s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"付款方式 — RiverSide"}],["$","meta","1",{"name":"description","content":"面向 RiverSide 宾客的服务和订单付款说明。"}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"canonical","href":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/zh/help/sposoby-oplaty/"}],["$","link","4",{"rel":"alternate","hrefLang":"ru","href":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/help/sposoby-oplaty/"}],["$","link","5",{"rel":"alternate","hrefLang":"en","href":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/en/help/sposoby-oplaty/"}],["$","link","6",{"rel":"alternate","hrefLang":"de","href":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/de/help/sposoby-oplaty/"}],["$","link","7",{"rel":"alternate","hrefLang":"zh","href":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/zh/help/sposoby-oplaty/"}],["$","link","8",{"rel":"alternate","hrefLang":"x-default","href":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/help/sposoby-oplaty/"}],["$","meta","9",{"name":"format-detection","content":"telephone=no"}],["$","meta","10",{"property":"og:title","content":"付款方式 — RiverSide"}],["$","meta","11",{"property":"og:description","content":"面向 RiverSide 宾客的服务和订单付款说明。"}],["$","meta","12",{"property":"og:url","content":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/zh/help/sposoby-oplaty/"}],["$","meta","13",{"property":"og:site_name","content":"RiverSide"}],["$","meta","14",{"property":"og:locale","content":"zh_CN"}],["$","meta","15",{"property":"og:image","content":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/riverside/wp-content/uploads/2023/06/dji_0053-scaled.jpg"}],["$","meta","16",{"property":"og:image:alt","content":"RiverSide"}],["$","meta","17",{"property":"og:type","content":"website"}],["$","meta","18",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","19",{"name":"twitter:title","content":"付款方式 — RiverSide"}],["$","meta","20",{"name":"twitter:description","content":"面向 RiverSide 宾客的服务和订单付款说明。"}],["$","meta","21",{"name":"twitter:image","content":"https://riverside-territory-map.fx8bvxbdph.chatgpt.site/riverside/wp-content/uploads/2023/06/dji_0053-scaled.jpg"}],["$","meta","22",{"name":"twitter:image:alt","content":"RiverSide"}],["$","link","23",{"rel":"icon","href":"/river-hotel-previews/territory-map-v5/riverside/wp-content/uploads/2019/05/logo.png"}],["$","$L2a","24",{}]]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$6"}},"a":"$@2c","u":"$@2d","b":"YG19VwR6rbP0vhAxLZXlQ"}
+2e:I[2751,[],"OutletBoundary"]
+:HL["/river-hotel-previews/territory-map-v5/_next/static/css/069c5d693170d206.css","style"]
+14:["$","p","1",{"children":["网上预订的沙滩躺椅仅支持银行卡付款。请选择银行卡支付，通过俄罗斯联邦储蓄银行（Sberbank）",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"完成付款。"}]]}]
+15:["$","p","2",{"children":["系统会将您转到 Sberbank 的安全支付页面。您",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"需要填写："}]]}]
+16:["$","p","3",{"children":"银行卡号；"}]
+17:["$","p","4",{"children":["银行卡类型或",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"支付网络；"}]]}]
+18:["$","p","5",{"children":["银行卡有效期的月",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"份和年份；"}]]}]
+19:["$","p","6",{"children":["以拉丁字母填写的持",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"卡人姓名；"}]]}]
+1a:["$","p","7",{"children":"安全码 CVC2 或 CVV2。"}]
+1b:["$","p","8",{"children":["随后可能需要输入短",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"信验证码。"}]]}]
+1c:["$","p","9",{"children":"交易安全"}]
+1d:["$","p","10",{"children":["支付网关使用经证书验证、采用 256 位加密的安全连接。如果您的发卡行使用 Verified by Visa 或 Mastercard SecureCode，可能会要求您",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"确认交易。"}]]}]
+1e:["$","p","11",{"children":["Sberbank 负责对付款信息保密。支付页面输入的个人数据仅在俄罗斯法律规定的情况下向第",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"三方提供。"}]]}]
+1f:["$","p","12",{"children":["银行卡交易按照 Mir（俄罗斯）、Visa 和 Mastercard 支付网络的",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"要求处理。"}]]}]
+20:["$","p","13",{"children":"退款"}]
+21:["$","p","14",{"children":["付款后",["$","span",null,{"className":"content_proseEnding__wLwa3","children":"不予退款。"}]]}]
+22:["$","link","0",{"rel":"stylesheet","href":"/river-hotel-previews/territory-map-v5/_next/static/css/069c5d693170d206.css","precedence":"next"}]
+23:["$","$L2e",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@2f"}]}]
+6:300
+2f:null
+2d:true
+6:C
+2c:0
+12:"$undefined"
+10:"$undefined"
+4:"$undefined"
+2b:"$undefined"
+24:"$undefined"
