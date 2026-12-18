@@ -1,0 +1,11 @@
+@font-face {
+  font-family: 'Noto Sans SC';
+  src: url('/river-hotel-previews/riverside-client-preview-20261218/fonts/noto-sans-sc.woff2') format('woff2');
+  font-weight: 100 900;
+  font-display: swap;
+  unicode-range: U+2E80-9FFF, U+F900-FAFF, U+FF00-FFEF;
+}
+
+:root {
+  --font-cjk: 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}

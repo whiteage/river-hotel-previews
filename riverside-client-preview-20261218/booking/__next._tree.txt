@@ -1,0 +1,6 @@
+:HL["/river-hotel-previews/riverside-client-preview-20261218/_next/static/css/61be7d5ec4f4125b.css","style"]
+:HL["/river-hotel-previews/riverside-client-preview-20261218/_next/static/css/e4dab0b8636edd54.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":"booking","h":64,"c":"$Q3"}]]
+1:[["children",{"s":"(ru)","h":48,"c":"$Q2"}]]
+0:{"b":"mwt4OexkShDGblJ6IzAwA","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

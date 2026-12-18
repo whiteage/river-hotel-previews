@@ -1,0 +1,291 @@
+{
+  "locations": {
+    "beach": {
+      "title": "Strandpool",
+      "category": "Am Pool",
+      "description": "Sonnenliegen säumen die offene Galerie am langen Becken. Jenseits des Wassers liegen hinter einer Hecke drei kleine Terrassen mit quadratischen Sonnenschirmen.",
+      "media": [
+        {
+          "title": "Am Beckenrand",
+          "caption": "Entlang des hellen Beckenrands fällt der Blick auf das Wasser, die Sonnenliegen und die Holzpfosten der Galerie.",
+          "alt": "Entlang des hellen Beckenrands fällt der Blick auf das Wasser, die Sonnenliegen und die Holzpfosten der Galerie."
+        },
+        {
+          "title": "Die Terrasse von den Apartments aus",
+          "caption": "Von den Apartments aus sind der Pool, die Galerie und die drei Terrassen an der Promenade zu sehen.",
+          "alt": "Von den Apartments aus sind der Pool, die Galerie und die drei Terrassen an der Promenade zu sehen."
+        },
+        {
+          "title": "Der Schriftzug am Beckenboden",
+          "caption": "Der Schriftzug RiverSide ist durch das Wasser zu erkennen. An den Längsseiten führen Leitern mit beidseitigem Handlauf ins Becken.",
+          "alt": "Der Schriftzug RiverSide ist durch das Wasser zu erkennen. An den Längsseiten führen Leitern mit beidseitigem Handlauf ins Becken."
+        },
+        {
+          "title": "Abend an der Galerie",
+          "caption": "Die Fenster des Gebäudes am Strandpool und die Lichter unter dem Vordach spiegeln sich im Wasser.",
+          "alt": "Die Fenster des Gebäudes am Strandpool und die Lichter unter dem Vordach spiegeln sich im Wasser."
+        }
+      ]
+    },
+    "room-bath": {
+      "title": "Privates Badehaus",
+      "category": "Badehäuser",
+      "description": "Das private Badehaus liegt direkt am Strandpool. Am Wasser entlang verläuft eine überdachte Galerie mit gemauerten Pfeilern und hölzernen Streben.",
+      "media": [
+        {
+          "title": "Galerie am Wasser",
+          "caption": "Am Becken entlang verläuft eine offene Galerie. Über ihrem dunklen Dachüberstand erheben sich ein Giebel und zwei breite Gaubenfenster.",
+          "alt": "Am Becken entlang verläuft eine offene Galerie. Über ihrem dunklen Dachüberstand erheben sich ein Giebel und zwei breite Gaubenfenster."
+        },
+        {
+          "title": "Unter dem Dach der Galerie",
+          "caption": "Ziegelpfeiler und Holzstreben rahmen die offene Seite der Galerie.",
+          "alt": "Ziegelpfeiler und Holzstreben rahmen die offene Seite der Galerie."
+        },
+        {
+          "title": "Die Fassade am Abend",
+          "caption": "Im Abendlicht wechseln sich entlang des Wassers Pfeiler und beleuchtete Öffnungen ab.",
+          "alt": "Im Abendlicht wechseln sich entlang des Wassers Pfeiler und beleuchtete Öffnungen ab."
+        }
+      ]
+    },
+    "hotel-pool": {
+      "title": "Hotelpool",
+      "category": "Am Pool",
+      "description": "Der Pool liegt im Innenhof zwischen den Hotelgebäuden. Von der Holzveranda sind es nur wenige Schritte bis zum Wasser. Rund um das Becken stehen Sonnenliegen.",
+      "media": [
+        {
+          "title": "Auf dem Holzdeck am Pool",
+          "caption": "Vom Beckenrand reicht der Blick über das Wasser und die Sonnenliegen bis zu den Hotelfassaden im Innenhof.",
+          "alt": "Vom Beckenrand reicht der Blick über das Wasser und die Sonnenliegen bis zu den Hotelfassaden im Innenhof."
+        },
+        {
+          "title": "Blick vom Balkon",
+          "caption": "Vom Balkon ist der ganze Hof zu sehen, mit dem rechteckigen Becken, den Sonnenliegen am Rand und der Veranda am gegenüberliegenden Gebäude.",
+          "alt": "Vom Balkon ist der ganze Hof zu sehen, mit dem rechteckigen Becken, den Sonnenliegen am Rand und der Veranda am gegenüberliegenden Gebäude."
+        },
+        {
+          "title": "Einstieg ins Wasser",
+          "caption": "Geschwungene Metallhandläufe ragen über die hölzerne Beckeneinfassung.",
+          "alt": "Geschwungene Metallhandläufe ragen über die hölzerne Beckeneinfassung."
+        },
+        {
+          "title": "Der Innenhof im Abendlicht",
+          "caption": "Die offene Poolterrasse und die Fenster der Hotelgebäude im Abendlicht.",
+          "alt": "Die offene Poolterrasse und die Fenster der Hotelgebäude im Abendlicht."
+        }
+      ]
+    },
+    "hotels": {
+      "title": "Hotelgebäude",
+      "category": "Übernachten",
+      "description": "Die beiden Hotelgebäude teilen sich einen Innenhof mit Garten und Pool. Auf der einen Seite öffnen sich Loggien unter einem geneigten Dach zum Hof, auf der anderen eine überdachte Veranda.",
+      "media": [
+        {
+          "title": "Der Hotelgarten am Abend",
+          "caption": "Über dem Garten zwischen den Hotelgebäuden leuchten die Loggien im Abendlicht.",
+          "alt": "Über dem Garten zwischen den Hotelgebäuden leuchten die Loggien im Abendlicht."
+        },
+        {
+          "title": "Das Hotel von der Einfahrt aus",
+          "caption": "Vom Parkplatz sind das geneigte Dach, die helle Giebelseite und der mit Ziegeln eingefasste Hoteleingang zu sehen.",
+          "alt": "Vom Parkplatz sind das geneigte Dach, die helle Giebelseite und der mit Ziegeln eingefasste Hoteleingang zu sehen."
+        },
+        {
+          "title": "Die Veranda im Innenhof",
+          "caption": "Unter einem langen Vordach schließt die Holzveranda an die helle Hotelfassade an.",
+          "alt": "Unter einem langen Vordach schließt die Holzveranda an die helle Hotelfassade an."
+        },
+        {
+          "title": "Loggien und Klinker",
+          "caption": "An der Längsseite sind das Ziegelmauerwerk, die Metallgeländer und die Verkleidung unter dem Dachüberstand zu sehen.",
+          "alt": "An der Längsseite sind das Ziegelmauerwerk, die Metallgeländer und die Verkleidung unter dem Dachüberstand zu sehen."
+        }
+      ]
+    },
+    "apartments": {
+      "title": "Apartments",
+      "category": "Übernachten",
+      "description": "Das Apartmenthaus steht direkt am Fluss neben dem Strandpool. Die verglaste Veranda blickt zur Promenade. Auf der Poolseite verläuft eine Hecke entlang der hellen Fassade.",
+      "media": [
+        {
+          "title": "Das Apartmenthaus vom Fluss aus",
+          "caption": "Die verglaste Stirnseite der Veranda zeigt zum Wasser. Dahinter erstreckt sich ein geneigtes Dach über die Länge des Hauses.",
+          "alt": "Die verglaste Stirnseite der Veranda zeigt zum Wasser. Dahinter erstreckt sich ein geneigtes Dach über die Länge des Hauses."
+        },
+        {
+          "title": "Von der Poolseite aus",
+          "caption": "Eine grüne Hecke trennt das Becken von der langen Fassade. Senkrechte Streifen aus Glasbausteinen gliedern die helle Wand.",
+          "alt": "Eine grüne Hecke trennt das Becken von der langen Fassade. Senkrechte Streifen aus Glasbausteinen gliedern die helle Wand."
+        },
+        {
+          "title": "Glasbausteine im Abendlicht",
+          "caption": "Ein senkrechtes Band aus Glasbausteinen teilt die Fensterreihen unter dem geneigten Dach.",
+          "alt": "Ein senkrechtes Band aus Glasbausteinen teilt die Fensterreihen unter dem geneigten Dach."
+        }
+      ]
+    },
+    "parking": {
+      "title": "Parkplatz",
+      "category": "Auf dem Gelände",
+      "description": "Der Parkplatz liegt vor den beiden Hotelgebäuden. Von hier sind beide Hoteleingänge gut zu sehen.",
+      "media": [
+        {
+          "title": "Der Platz vor den Hotels",
+          "caption": "Die Stellplätze liegen vor den beiden Hotelgebäuden. Dazwischen ist der Eingang zum Innenhof zu erkennen.",
+          "alt": "Die Stellplätze liegen vor den beiden Hotelgebäuden. Dazwischen ist der Eingang zum Innenhof zu erkennen."
+        },
+        {
+          "title": "Am Hoteleingang",
+          "caption": "Bodenmarkierungen gliedern die Stellplätze. Dahinter liegt der Eingang zum Gebäude mit dem geneigten Dach.",
+          "alt": "Bodenmarkierungen gliedern die Stellplätze. Dahinter liegt der Eingang zum Gebäude mit dem geneigten Dach."
+        },
+        {
+          "title": "Der Parkplatz am Abend",
+          "caption": "Hinter einer Reihe geparkter Autos leuchten die Fenster des Hotels.",
+          "alt": "Hinter einer Reihe geparkter Autos leuchten die Fenster des Hotels."
+        }
+      ]
+    },
+    "bath": {
+      "title": "Suworow-Badehaus",
+      "category": "Badehäuser",
+      "description": "Der Haupteingang des Suworow-Badehauses liegt zum Garten hin. Auf der Flussseite verläuft eine Terrasse mit einem weißen Zeltdach entlang der hohen Fenster.",
+      "media": [
+        {
+          "title": "Die Fenster zur Promenade",
+          "caption": "Von der Promenade sieht man abends das Licht hinter den hohen Fenstern des flussseitigen Gebäudeflügels.",
+          "alt": "Von der Promenade sieht man abends das Licht hinter den hohen Fenstern des flussseitigen Gebäudeflügels."
+        },
+        {
+          "title": "Suworow-Badehaus und Garten",
+          "caption": "Der Haupteingang öffnet sich zum Garten. Zwischen den beiden Gebäudeflügeln steht das weiße Zeltdach.",
+          "alt": "Der Haupteingang öffnet sich zum Garten. Zwischen den beiden Gebäudeflügeln steht das weiße Zeltdach."
+        },
+        {
+          "title": "Eingang vom Garten aus",
+          "caption": "Der Haupteingang des Suworow-Badehauses öffnet sich zu einem gepflasterten Gartenweg.",
+          "alt": "Der Haupteingang des Suworow-Badehauses öffnet sich zu einem gepflasterten Gartenweg."
+        },
+        {
+          "title": "Becken und Tauchbottich",
+          "caption": "Auf der offenen Terrasse neben dem Badehaus stehen ein erhöhtes Becken und ein Tauchbottich.",
+          "alt": "Auf der offenen Terrasse neben dem Badehaus stehen ein erhöhtes Becken und ein Tauchbottich."
+        }
+      ]
+    },
+    "tent": {
+      "title": "Terrasse des Badehauses",
+      "category": "Badehäuser",
+      "description": "Auf der Terrasse des Suworow-Badehauses steht ein weißes Zeltdach neben dem Außenpool. Sonnenliegen säumen den Beckenrand, dahinter liegt die Uferpromenade.",
+      "media": [
+        {
+          "title": "Zeltdach und Pool vom Fluss aus",
+          "caption": "Das weiße Zeltdach liegt zur Promenade hin. Daneben sind der Pool, der runde Tauchbottich und eine Fläche mit Sonnenliegen zu sehen.",
+          "alt": "Das weiße Zeltdach liegt zur Promenade hin. Daneben sind der Pool, der runde Tauchbottich und eine Fläche mit Sonnenliegen zu sehen."
+        },
+        {
+          "title": "Becken und Tauchbottich",
+          "caption": "Auf der offenen Terrasse neben dem Badehaus stehen ein erhöhtes Becken und ein Tauchbottich.",
+          "alt": "Auf der offenen Terrasse neben dem Badehaus stehen ein erhöhtes Becken und ein Tauchbottich."
+        },
+        {
+          "title": "Das Zeltdach im Badehaushof",
+          "caption": "Das weiße Tuch überspannt den Innenwinkel des L-förmigen Gebäudes.",
+          "alt": "Das weiße Tuch überspannt den Innenwinkel des L-förmigen Gebäudes."
+        },
+        {
+          "title": "Am Rand des Zeltdachs",
+          "caption": "Unter dem Rand des hellen Tuchs wird der Untergurt des Metallfachwerks sichtbar.",
+          "alt": "Unter dem Rand des hellen Tuchs wird der Untergurt des Metallfachwerks sichtbar."
+        },
+        {
+          "title": "Das Zeltdach am Abend",
+          "caption": "Im Abendlicht hebt sich das weiße Zeltdach im Innenhof des Badehauses ab.",
+          "alt": "Im Abendlicht hebt sich das weiße Zeltdach im Innenhof des Badehauses ab."
+        }
+      ]
+    },
+    "garden": {
+      "title": "Garten an der Promenade",
+      "category": "Gärten und Spazierwege",
+      "description": "Die Gartenwege treffen sich auf einem runden Platz im Grünen. Von hier führen breite Stufen direkt hinunter ans Wasser.",
+      "media": [
+        {
+          "title": "Der Garten am Suworow-Badehaus",
+          "caption": "Aus der Vogelperspektive sieht man die Grüninsel mit ihren Wegen und den Eingang zum Badehaus.",
+          "alt": "Aus der Vogelperspektive sieht man die Grüninsel mit ihren Wegen und den Eingang zum Badehaus."
+        },
+        {
+          "title": "Auf dem Gartenweg",
+          "caption": "Von der Treppe zum Fluss führt der Weg durch den Garten zum Badehaus.",
+          "alt": "Von der Treppe zum Fluss führt der Weg durch den Garten zum Badehaus."
+        },
+        {
+          "title": "Die Treppe zur Promenade",
+          "caption": "Breite Stufen verbinden den oberen Gartenplatz mit der Uferpromenade.",
+          "alt": "Breite Stufen verbinden den oberen Gartenplatz mit der Uferpromenade."
+        },
+        {
+          "title": "Der Garten in der Dämmerung",
+          "caption": "Vom Ufer sind die Leuchten an den Wegen und der beleuchtete Eingang zum Badehaus zu sehen.",
+          "alt": "Vom Ufer sind die Leuchten an den Wegen und der beleuchtete Eingang zum Badehaus zu sehen."
+        }
+      ]
+    },
+    "quay": {
+      "title": "Uferpromenade",
+      "category": "Am Fluss",
+      "description": "Von der Promenade schweift der Blick über den Fluss. Der Weg führt an der Strandterrasse, der Gartentreppe und dem Zugang zum Anleger vorbei.",
+      "media": [
+        {
+          "title": "Die Promenade vom Fluss aus",
+          "caption": "Hinter dem verzierten Geländer stehen Kugelleuchten, Terrassen mit Sonnenschirmen und Pavillons am Ufer.",
+          "alt": "Hinter dem verzierten Geländer stehen Kugelleuchten, Terrassen mit Sonnenschirmen und Pavillons am Ufer."
+        },
+        {
+          "title": "Terrassen am Ufer",
+          "caption": "Drei Terrassen mit Sonnenschirmen öffnen sich zur Promenade am Wasser.",
+          "alt": "Drei Terrassen mit Sonnenschirmen öffnen sich zur Promenade am Wasser."
+        },
+        {
+          "title": "Pavillons am Ufer",
+          "caption": "Die Pavillons des Strandbereichs stehen hinter den Leuchten der Uferpromenade.",
+          "alt": "Die Pavillons des Strandbereichs stehen hinter den Leuchten der Uferpromenade."
+        },
+        {
+          "title": "Am Ufer entlang in der Abenddämmerung",
+          "caption": "Vor den beleuchteten Pavillons zeichnen Leuchten den Verlauf der Promenade nach.",
+          "alt": "Vor den beleuchteten Pavillons zeichnen Leuchten den Verlauf der Promenade nach."
+        }
+      ]
+    },
+    "pier": {
+      "title": "Anlegesteg",
+      "category": "Am Fluss",
+      "description": "Ein kurzer Steg verbindet die Promenade mit dem schwimmenden Anleger. Von hier fällt der Blick vom Wasser auf das Ufer von RiverSide.",
+      "media": [
+        {
+          "title": "Der Anleger vom Fluss aus",
+          "caption": "Der Ponton besteht aus mehreren Abschnitten und verläuft parallel zum Ufer. In der Mitte mündet der Zugang von der Promenade.",
+          "alt": "Der Ponton besteht aus mehreren Abschnitten und verläuft parallel zum Ufer. In der Mitte mündet der Zugang von der Promenade."
+        },
+        {
+          "title": "Auf dem schwimmenden Ponton",
+          "caption": "Auf Augenhöhe fällt der Blick auf den Belag, den Zugangssteg und die Terrassen am Ufer.",
+          "alt": "Auf Augenhöhe fällt der Blick auf den Belag, den Zugangssteg und die Terrassen am Ufer."
+        },
+        {
+          "title": "Abschnitte des Stegbelags",
+          "caption": "Am Pontonrand sind die Verbindungen zwischen den Abschnitten und die Beschläge zum Festmachen zu erkennen.",
+          "alt": "Am Pontonrand sind die Verbindungen zwischen den Abschnitten und die Beschläge zum Festmachen zu erkennen."
+        },
+        {
+          "title": "Lichter am Anleger",
+          "caption": "Ein schmaler Wasserstreifen trennt in der Dämmerung den Ponton von der Promenade.",
+          "alt": "Ein schmaler Wasserstreifen trennt in der Dämmerung den Ponton von der Promenade."
+        }
+      ]
+    }
+  }
+}

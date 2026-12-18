@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="robots" content="noindex, follow">
+  <title>Карта территории · RiverSide Country Club</title>
+  <meta name="description" content="Откройте территорию RiverSide в Калининграде. Дневная и вечерняя карты, бассейны, гостиничные корпуса, сквер и прогулка вдоль реки.">
+  <link rel="icon" href="brand/logo.png">
+  <link rel="preload" as="font" href="../fonts/manrope.woff2" type="font/woff2" crossorigin>
+  <script>
+    const params = new URLSearchParams(location.search);
+    if (window.parent === window) {
+      const lang = params.get('lang')?.toLowerCase();
+      const prefix = ['en', 'de', 'zh'].includes(lang) ? lang + '/' : '';
+      location.replace('../' + prefix + 'map/' + location.hash);
+    } else {
+      const embed = params.get('embed');
+      const mode = embed === '1' || embed === 'detailed' ? embed : 'page';
+      document.documentElement.dataset.embed = mode;
+      if (mode !== '1') {
+        if (document.referrer && new URL(document.referrer).origin === location.origin) {
+          const hash = window.parent.location.hash;
+          if (hash) history.replaceState(null, '', hash);
+        }
+        const preload = document.createElement('link');
+        preload.rel = 'preload'; preload.as = 'image'; preload.type = 'image/avif';
+        preload.imageSizes = '100vw';
+        const dayWidths = [960,1600,2560,3840,5760,7680];
+        preload.imageSrcset = dayWidths.map(w => 'map/atlas/day-'+w+'.avif '+w+'w').join(', ');
+        document.head.append(preload);
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="../fonts/noto-sans-sc.css">
+  <link rel="stylesheet" href="style.css?v=map-dialog">
+  <script type="module" src="app.js?v=map-links"></script>
+</head>
+<body>
+  <a href="#labels" class="skip" data-i18n="skip">Перейти к управлению картой</a>
+  <main>
+    <div class="heading"><h1 data-i18n="heading">Карта территории</h1>
+      <div class="period" role="group" data-label="period" aria-label="Освещение карты">
+        <button type="button" id="day" aria-pressed="true"><span data-icon="sun"></span><span data-i18n="day">День</span></button>
+        <button type="button" id="evening" aria-pressed="false"><span data-icon="moon"></span><span data-i18n="evening">Вечер</span></button>
+      </div>
+    </div>
+    <div class="atlas" id="atlas">
+      <section class="map-shell" data-label="map" aria-label="Архитектурная карта">
+        <div id="viewport" class="viewport" tabindex="0" data-label="viewport" aria-label="Карта территории. Масштаб меняется кнопками плюс и минус. При увеличении карту можно перемещать.">
+          <div class="surface" id="surface">
+            <div id="plates"><picture class="plate showing" data-period="day">
+              <source type="image/avif" sizes="100vw">
+              <img sizes="100vw" fetchpriority="high" decoding="async" draggable="false" data-alt="dayAlt" alt="Дневной вид Riverside с реки. За причалом и набережной видны бассейны, сквер и гостиничные корпуса.">
+            </picture></div>
+            <svg id="regions" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="map-land" x2="0" y2="1">
+                  <stop stop-color="#faf6eb"/>
+                  <stop offset="1" stop-color="#eee9d8"/>
+                </linearGradient>
+                <linearGradient id="map-water" x2="0" y2="1">
+                  <stop stop-color="#acced3"/>
+                  <stop offset="1" stop-color="#75a9b5"/>
+                </linearGradient>
+                <linearGradient id="map-pool" x2="0" y2="1">
+                  <stop stop-color="#a4dfea"/>
+                  <stop offset="1" stop-color="#4aadc0"/>
+                </linearGradient>
+                <linearGradient id="map-garden" x2="0" y2="1">
+                  <stop stop-color="#c6d6af"/>
+                  <stop offset="1" stop-color="#a6be91"/>
+                </linearGradient>
+                <pattern id="map-ripples" width="86" height="37" patternUnits="userSpaceOnUse">
+                  <path d="M0 12q10-1.8 20 0t20 0m15 15q7.5-1.5 15 0t15 0" fill="none" stroke="#eaf8fc" stroke-opacity=".45" stroke-width="1" vector-effect="non-scaling-stroke"/>
+                </pattern>
+                <pattern id="map-parking-bays" width="8" height="13" patternUnits="userSpaceOnUse">
+                  <path d="M.5 0v12" stroke="#fffdf4" stroke-opacity=".85" stroke-width="1"/>
+                </pattern>
+                <pattern id="map-planks" width="5" height="5" patternUnits="userSpaceOnUse">
+                  <path d="M.5 0v5" stroke="#9d815c" stroke-opacity=".22" stroke-width="1"/>
+                </pattern>
+                <g id="map-tree">
+                  <ellipse cx="2" cy="2.5" rx="5" ry="4.5" fill="#4c693e" opacity=".18"/>
+                  <circle r="4.8" fill="#76965f"/>
+                  <circle cx="-1.35" cy="-1.2" r="3.1" fill="#99b680"/>
+                </g>
+                <path id="map-bank" d="M0 393H464V438H0Z"/>
+              </defs>
+              <g class="map-scenery">
+                <rect width="464" height="438" fill="url(#map-land)"/>
+                <!-- The satellite outline is oriented parallel to the riverwalk. -->
+                <path d="M22 377V242L51 208 84 196 79 106 88 62 146 40 247 18 268 18 273 71H296V188L313 268 439 254V393H48Z" fill="#e1e5ca"/>
+                <path d="M96 212V76Q96 62 110 62H240" fill="none" stroke="#d7d8d1" stroke-width="16" stroke-linecap="round"/>
+                <rect x="120" y="47" width="126" height="29" rx="5" fill="#d7d8d1"/>
+                <rect x="127" y="59" width="112" height="13" fill="url(#map-parking-bays)"/>
+                <rect x="174" y="79" width="65" height="68" rx="2" fill="url(#map-garden)"/>
+                <path d="M205 83v60m-28-28h58" fill="none" stroke="#e8ddc1" stroke-width="4"/>
+                <circle cx="205" cy="115" r="8" fill="#dec9a5"/>
+                <rect x="179" y="151" width="49" height="41" fill="#dbc5a4"/>
+                <rect x="185" y="155" width="31" height="33" rx="1" fill="#e9d9bd"/>
+                <use href="#map-bank" fill="url(#map-water)"/>
+                <use href="#map-bank" fill="url(#map-ripples)"/>
+              </g>
+              <g id="map-details" class="map-scenery">
+                <g fill="#5e483c" opacity=".24">
+                  <path d="M138 112 169 94V205L138 184Z M267 97 291 79V192L267 176Z M39 303 50 285V381L39 364Z"/>
+                  <path d="M64 285H174V307H64Z M181 270H211V298H220V380L203 366V312H181Z"/>
+                  <path d="M295 273H427L403 296H319Z M427 273V381H353L375 357H403V296Z"/>
+                </g>
+                <path d="M107 94 138 112V184L107 205M169 94 138 112M169 205 138 184 M244 79 267 97V176L244 192M291 79 267 97M291 192 267 176 M27 285 39 303V364L27 381M50 285 39 303M50 381 39 364 M64 285H174 M296 273 319 296H403L427 273M403 296V357H375L353 381" fill="none" stroke="#614b3d" stroke-opacity=".5" stroke-width=".8"/>
+                <rect x="226" y="211" width="61" height="13" fill="url(#map-parking-bays)"/>
+                <rect x="80" y="246" width="80" height="13" fill="url(#map-parking-bays)"/>
+                <rect x="58" y="344" width="73" height="11" fill="url(#map-planks)"/>
+                <rect x="58" y="358" width="73" height="19" fill="#b7c69c"/>
+                <path d="M78 359v18m26-18v18" stroke="#e1d5b9" stroke-width="2"/>
+                <path d="M263 296v47m-22-21h44" stroke="#e7d7b8" stroke-width="4"/>
+                <circle cx="263" cy="322" r="7.5" fill="#dbc09a"/>
+                <use href="#map-tree" x="182" y="88"/><use href="#map-tree" x="230" y="87"/>
+                <use href="#map-tree" x="183" y="137"/><use href="#map-tree" x="228" y="139"/>
+                <use href="#map-tree" x="246" y="303"/><use href="#map-tree" x="280" y="304"/>
+                <use href="#map-tree" x="246" y="337"/><use href="#map-tree" x="281" y="337"/>
+                <use href="#map-tree" x="65" y="368"/><use href="#map-tree" x="92" y="367"/><use href="#map-tree" x="118" y="367"/>
+                <rect x="276" y="356" width="23" height="20" rx="1" fill="url(#map-pool)" stroke="#f8f2dc"/>
+                <rect x="313" y="354" width="32" height="24" fill="#f7f1e2" stroke="#e3d6bf"/>
+                <path d="M313 354l16 7 16-7v24l-16-7-16 7Z" fill="#e5d9c5"/>
+                <path d="M52 390H439" fill="none" stroke="#b3a380" stroke-width="1"/>
+                <rect x="98" y="406" width="83" height="11" fill="url(#map-planks)"/>
+              </g>
+            </svg>
+            <span class="river-name" data-i18n="riverName">Новая Преголя</span>
+          </div>
+          <svg id="leaders" aria-hidden="true"></svg><div id="markers"></div>
+          <span id="map-status" role="status" hidden></span>
+        </div>
+        <div class="map-tools">
+          <div class="map-actions">
+            <button type="button" id="full-period" class="tool" data-label="eveningMap" data-title="eveningMap" title="Вечерняя карта" aria-label="Вечерняя карта"><span data-icon="moon"></span></button>
+            <button type="button" id="labels" class="tool" data-title="hideMarkers" data-label="showMarkers" title="Скрыть метки" aria-pressed="true" aria-label="Показать метки"><span data-icon="pin"></span></button>
+            <span class="rule"></span>
+            <button type="button" id="minus" class="tool" data-title="zoomOut" data-label="zoomOut" title="Отдалить" aria-label="Отдалить"><span data-icon="minus"></span></button>
+            <button type="button" id="fit" class="scale" data-title="fit" data-label="fit" title="Вернуть общий вид" aria-label="Вернуть общий вид"><output id="scale">100%</output></button>
+            <button type="button" id="plus" class="tool" data-title="zoomIn" data-label="zoomIn" title="Приблизить" aria-label="Приблизить"><span data-icon="plus"></span></button>
+            <span class="rule"></span><button type="button" id="fullscreen" class="tool" data-title="fullscreen" data-label="fullscreen" title="На весь экран" aria-label="На весь экран"><span data-icon="expand"></span></button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="detail-top"><button id="return" type="button" class="text-button"><span data-icon="back"></span><span data-i18n="back">К карте</span></button>
+      <a class="detail-brand" href="../" target="_top" data-label="siteHome" aria-label="На главную RiverSide"><img width="43" height="34" src="brand/logo.png" alt="RiverSide Country Club"></a>
+    </div>
+    <div class="detail-layout">
+      <div class="gallery-column"><div class="visual"><div id="media-stage" aria-busy="false"></div>
+        <button type="button" id="media-expand" data-label="expand" data-title="expand" aria-label="Развернуть изображение" title="Развернуть изображение"><span data-icon="expand"></span></button>
+        <span id="media-type" class="media-type" data-i18n="credit">Архитектурная визуализация</span>
+        <div id="gallery-controls" class="gallery-controls" hidden><button type="button" id="prev" data-label="prev" aria-label="Предыдущий кадр"><span data-icon="back"></span></button><output id="position"></output><button type="button" id="next" data-label="next" aria-label="Следующий кадр"><span data-icon="forward"></span></button></div>
+      </div></div>
+      <section class="detail-info"><div class="place-category" id="category"></div><h2 id="detail-title"></h2><p id="description"></p>
+        <div id="thumbs" class="thumbs" role="group" data-label="views" aria-label="Ракурсы"></div>
+        <p class="caption" id="caption" aria-live="polite"></p>
+      </section>
+    </div>
+    <div class="detail-footer"><a class="detail-action" id="detail-action" target="_top" hidden></a></div>
+  </dialog>
+  <noscript>
+    <p lang="ru">Для интерактивной карты включите JavaScript. <a href="map/atlas/day-3840.webp">Дневная карта</a> · <a href="map/atlas/evening-3840.webp">Вечерняя карта</a></p>
+    <p lang="en">Enable JavaScript to explore the interactive map. <a href="map/atlas/day-3840.webp">Daytime map</a> · <a href="map/atlas/evening-3840.webp">Evening map</a></p>
+    <p lang="de">Aktivieren Sie JavaScript für den interaktiven Lageplan. <a href="map/atlas/day-3840.webp">Tagesansicht</a> · <a href="map/atlas/evening-3840.webp">Abendansicht</a></p>
+    <p lang="zh-CN">请启用 JavaScript 以浏览互动地图。<a href="map/atlas/day-3840.webp">日间地图</a> · <a href="map/atlas/evening-3840.webp">傍晚地图</a></p>
+  </noscript>
+</body>
+</html>
