@@ -1,6 +1,6 @@
-:HL["/river-hotel-previews/main/_next/static/css/18ea33ed7bbe46cf.css","style"]
-:HL["/river-hotel-previews/main/_next/static/css/4d56d5755ecfac0c.css","style"]
+:HL["/river-hotel-previews/main/_next/static/css/afd31593af3a9876.css","style"]
+:HL["/river-hotel-previews/main/_next/static/css/50b280635a1f1d22.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"c","k":"hotel/suite-river","s":["booking","certificates","map"]},"h":64,"c":"$Q3"}]]
 1:[["children",{"s":"zh","h":48,"c":"$Q2"}]]
-0:{"b":"7KTHhsBd-c4j-eTE7S4cC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"dYDDMQKuljqG3-gHHZEx3","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
