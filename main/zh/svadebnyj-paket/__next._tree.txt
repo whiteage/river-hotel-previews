@@ -1,0 +1,6 @@
+:HL["/river-hotel-previews/main/_next/static/css/18ea33ed7bbe46cf.css","style"]
+:HL["/river-hotel-previews/main/_next/static/css/4d56d5755ecfac0c.css","style"]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"c","k":"svadebnyj-paket","s":["booking","certificates","map"]},"h":64,"c":"$Q3"}]]
+1:[["children",{"s":"zh","h":48,"c":"$Q2"}]]
+0:{"b":"7KTHhsBd-c4j-eTE7S4cC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
